@@ -1,0 +1,43 @@
+package com.inventory.smart.model;
+
+import java.time.LocalDateTime;
+
+/**
+ * Registra un movimiento histórico de stock (Entrada o Salida).
+ * * @author Juan
+ * @since 1.0
+ */
+public class MovimientoInventario implements IIdentifiable {
+    private Long id;
+    private Long productoId;
+    private TipoMovimiento tipo;
+    private int cantidad;
+    private int stockResultante;
+    private String motivo;
+    private LocalDateTime fecha;
+
+    public MovimientoInventario() {}
+
+    @Override
+    public Long getId() { return id; }
+    @Override
+    public void setId(Long id) { this.id = id; }
+
+    public Long getProductoId() { return productoId; }
+    public void setProductoId(Long productoId) { this.productoId = productoId; }
+
+    public TipoMovimiento getTipo() { return tipo; }
+    public void setTipo(TipoMovimiento tipo) { this.tipo = tipo; }
+
+    public int getCantidad() { return cantidad; }
+    public void setCantidad(int cantidad) { this.cantidad = cantidad; }
+
+    public int getStockResultante() { return stockResultante; }
+    public void setStockResultante(int stockResultante) { this.stockResultante = stockResultante; }
+
+    public String getMotivo() { return motivo; }
+    public void setMotivo(String motivo) { this.motivo = motivo; }
+
+    public LocalDateTime getFecha() { return fecha; }
+    public void setFecha(LocalDateTime fecha) { this.fecha = fecha; }
+}
